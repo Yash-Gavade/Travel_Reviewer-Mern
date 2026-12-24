@@ -12,16 +12,6 @@
 
 
 
-
-Team Members:
-
-
-1. Yash Gavade  - 16010120015
-2. Jinay Jain -16010120018
-
-
-
-
 # MERN-Project_ 
 
 
